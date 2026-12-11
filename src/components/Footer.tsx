@@ -42,7 +42,6 @@ const Footer = () => {
             <ul className="space-y-4">
               <FooterLink href="/collezioni" label="Collezioni" />
               <FooterLink href="/sostenibilita" label="Sostenibilità" />
-              <FooterLink href="/emeraldscanner" label="Emerald Scanner" />
               <FooterLink href="/chi-siamo" label="Chi Siamo" />
             </ul>
           </div>

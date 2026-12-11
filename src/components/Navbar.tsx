@@ -17,7 +17,7 @@ const links = [
   { to: "/collezioni", label: "Collezioni" },
   { to: "/chi-siamo", label: "Chi Siamo" },
   { to: "/sostenibilita", label: "Sostenibilità" },
-  { to: "/emeraldscanner", label: "Emerald Scanner" },
+  // Emerald Scanner in manutenzione (n8n spento): vedi emeraldscanner/page.tsx
 ];
 
 const Navbar = () => {

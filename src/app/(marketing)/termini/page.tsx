@@ -136,13 +136,9 @@ export default function TerminiPage() {
 
       <h2>14. Risoluzione alternativa delle controversie</h2>
       <p>
-        Ai sensi dell&apos;art. 14 del Reg. UE 524/2013, la Commissione Europea mette a disposizione
-        dei consumatori una piattaforma per la risoluzione delle controversie online (ODR),
-        accessibile all&apos;indirizzo{" "}
-        <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">
-          ec.europa.eu/consumers/odr
-        </a>
-        .
+        Il consumatore può rivolgersi a un organismo di risoluzione alternativa delle controversie
+        (ADR) tra quelli previsti dagli artt. 141 e seguenti del Codice del Consumo (D.Lgs.
+        206/2005). Resta salvo il diritto di rivolgersi al giudice competente.
       </p>
 
       <h2>15. Contatti</h2>
